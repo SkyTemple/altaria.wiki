@@ -1,5 +1,5 @@
-> [!WARNING]
-> This article is a **draft**. None of what's listed here applies yet, and everything is subject to change!
+> [!NOTE]
+> The information contained in this article does not yet apply to the current version of Altaria. The version supporting this syntax will be released soon.
 
 The amount of points to give or take when using the `/gp` command is specified as a string. This wiki page documents the format of the *amount* parameter.
 
